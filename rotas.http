@@ -1,0 +1,25 @@
+# Home
+GET http://localhost:3000/
+
+###
+# LISTA DE USUARIOS
+
+GET http://localhost:3000/users
+
+###
+# CADASTRO DE USUARIO
+
+POST http://localhost:3000/users
+
+
+###
+# ATUALIZAÇÃO DE USUARIO
+PUT http://localhost:3000/users/45
+
+###
+# EXCLUSÃO DE USUARIO
+DELETE http://localhost:3000/users/45
+
+###
+# pedidos
+GET http://localhost:3000/users/45/pedidos/3345KB
